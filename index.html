@@ -604,6 +604,58 @@
         <p class="note" id="status">Demonstration only.</p>
       </div>
     </div>
+    
+<div class="demo" id="process-documentation">
+  <h3>Process Documentation &amp; Standardization</h3>
+  <p class="note">
+    Interactive demonstration of how operational procedures can be
+    organized into clear steps, responsibilities, and follow-up.
+    This is an illustrative example, not an actual company SOP.
+  </p>
+
+  <div class="card">
+    <h3>Sample Procedure: Operational Performance Review</h3>
+    <p>
+      <strong>Purpose:</strong> Ensure that performance concerns are
+      reviewed, discussed, addressed, and monitored consistently.
+    </p>
+
+    <label for="processStep">Select a process step</label>
+    <select id="processStep">
+      <option value="1">1. Review Performance Results</option>
+      <option value="2">2. Investigate Performance Concerns</option>
+      <option value="3">3. Agree on Corrective Actions</option>
+      <option value="4">4. Monitor Progress</option>
+    </select>
+
+    <div class="card" style="margin-top:16px">
+      <p class="note">PROCESS DETAILS</p>
+      <h3 id="processTitle">1. Review Performance Results</h3>
+      <p id="processDescription">
+        Review campaign results, individual performance,
+        attendance, and relevant quality indicators.
+      </p>
+      <p><strong>Primary responsibility:</strong></p>
+      <p id="processOwner">Operations Manager</p>
+      <p><strong>Expected outcome:</strong></p>
+      <p id="processOutcome">
+        A clear understanding of current performance and any
+        areas requiring attention.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Why Standardized Procedures Matter</h3>
+    <ul>
+      <li>Clarify responsibilities at each stage.</li>
+      <li>Reduce confusion when managers provide operational support.</li>
+      <li>Establish consistent management practices.</li>
+      <li>Make follow-up and accountability easier to maintain.</li>
+    </ul>
+  </div>
+</div>
+
   </section>
 
   <section id="contact">
@@ -742,6 +794,47 @@
       recommendation.textContent =
         "Continue monitoring performance and check that quality, productivity, and operational standards remain consistent.";
     }
+  });
+</script>
+
+  
+<script>
+  const processSteps = {
+    "1": {
+      title: "1. Review Performance Results",
+      description: "Review campaign results, individual performance, attendance, and relevant quality indicators.",
+      owner: "Operations Manager",
+      outcome: "A clear understanding of current performance and any areas requiring attention."
+    },
+    "2": {
+      title: "2. Investigate Performance Concerns",
+      description: "Examine available information, identify possible contributing factors, and verify explanations before deciding what needs to be addressed.",
+      owner: "Operations Manager, with Team Leader support",
+      outcome: "A better understanding of the problem supported by operational evidence."
+    },
+    "3": {
+      title: "3. Agree on Corrective Actions",
+      description: "Develop practical actions, review their feasibility and potential impact, and obtain the appropriate management approval before implementation.",
+      owner: "Operations Manager, subject to Director oversight",
+      outcome: "An agreed action plan with clear responsibilities and expected results."
+    },
+    "4": {
+      title: "4. Monitor Progress",
+      description: "Check whether agreed actions are being implemented, review the results, and determine whether adjustments or further action are necessary.",
+      owner: "Operations Manager, with Director oversight",
+      outcome: "Documented progress and follow-up decisions."
+    }
+  };
+
+  const processSelector = document.getElementById("processStep");
+
+  processSelector.addEventListener("change", function () {
+    const step = processSteps[this.value];
+
+    document.getElementById("processTitle").textContent = step.title;
+    document.getElementById("processDescription").textContent = step.description;
+    document.getElementById("processOwner").textContent = step.owner;
+    document.getElementById("processOutcome").textContent = step.outcome;
   });
 </script>
 
