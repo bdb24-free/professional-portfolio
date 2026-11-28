@@ -545,6 +545,51 @@
 </div>
 
       
+<div class="demo" id="performance-analysis">
+  <h3>Performance Analysis &amp; Improvement</h3>
+  <p class="note">
+    Interactive demonstration: compare actual results against an operational target.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <label for="analysisTarget">Target</label>
+      <input type="number" id="analysisTarget" value="500" min="0">
+    </div>
+
+    <div class="card">
+      <label for="analysisActual">Actual Result</label>
+      <input type="number" id="analysisActual" value="460" min="0">
+    </div>
+  </div>
+
+  <button type="button" id="analyzePerformance">
+    Analyze Performance
+  </button>
+
+  <div class="card" style="margin-top:20px">
+    <p class="note">Target Achievement</p>
+    <h3 id="analysisAchievement">92%</h3>
+
+    <p class="note">Performance Gap</p>
+    <h3 id="analysisGap">40 below target</h3>
+
+    <p id="analysisStatus">
+      Performance is below target and requires further investigation.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Management Analysis</h3>
+    <p id="analysisRecommendation">
+      Review possible contributing factors such as contact rates,
+      agent productivity, attendance, and appointment quality.
+      Validate the evidence before deciding on corrective action.
+    </p>
+  </div>
+</div>
+
+      
       <div class="demo">
         <h3>Interactive KPI Demonstration</h3>
         <p class="note">Illustrative calculator — not actual company performance data.</p>
@@ -654,6 +699,50 @@
 
   campaignSelector.addEventListener("change", updateDashboard);
   updateDashboard();
+</script>
+
+  
+<script>
+  document.getElementById("analyzePerformance").addEventListener("click", function () {
+    const target = Number(document.getElementById("analysisTarget").value);
+    const actual = Number(document.getElementById("analysisActual").value);
+
+    const achievement = document.getElementById("analysisAchievement");
+    const gap = document.getElementById("analysisGap");
+    const status = document.getElementById("analysisStatus");
+    const recommendation = document.getElementById("analysisRecommendation");
+
+    if (!Number.isFinite(target) || !Number.isFinite(actual) ||
+        target <= 0 || actual < 0) {
+      achievement.textContent = "—";
+      gap.textContent = "Invalid values";
+      status.textContent = "Enter a target greater than zero and a non-negative actual result.";
+      recommendation.textContent = "Correct the input values before analyzing performance.";
+      return;
+    }
+
+    const percentage = (actual / target) * 100;
+    const difference = actual - target;
+
+    achievement.textContent = percentage.toFixed(1) + "%";
+
+    if (difference < 0) {
+      gap.textContent = Math.abs(difference) + " below target";
+      status.textContent = "Performance is below target and requires investigation.";
+      recommendation.textContent =
+        "Review possible contributing factors such as contact rates, agent productivity, attendance, and appointment quality. Validate the evidence before deciding on corrective action.";
+    } else if (difference > 0) {
+      gap.textContent = difference + " above target";
+      status.textContent = "Performance has exceeded the target.";
+      recommendation.textContent =
+        "Review which practices contributed to the result and determine whether they can be maintained consistently without compromising quality.";
+    } else {
+      gap.textContent = "Target achieved";
+      status.textContent = "Performance has reached the target.";
+      recommendation.textContent =
+        "Continue monitoring performance and check that quality, productivity, and operational standards remain consistent.";
+    }
+  });
 </script>
 
   
