@@ -644,6 +644,70 @@
       </p>
     </div>
   </div>
+</div>
+
+    
+<div class="demo" id="problem-solving">
+  <h3>Operational Problem-Solving</h3>
+
+  <p class="note">
+    Interactive management case studies using fictional operational
+    scenarios to demonstrate structured investigation and decision-making.
+  </p>
+
+  <div class="card">
+    <label for="problemScenario">Select an operational problem</label>
+
+    <select id="problemScenario">
+      <option value="performance">Campaign Performance Below Target</option>
+      <option value="attendance">Declining Workforce Attendance</option>
+      <option value="quality">Declining Call Quality</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <p class="note">PROBLEM IDENTIFIED</p>
+
+    <h3 id="problemTitle">Campaign Performance Below Target</h3>
+
+    <p id="problemDescription">
+      Campaign results have fallen below the required target.
+      The reason for the decline has not yet been established.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>1. Investigation</h3>
+    <p id="problemInvestigation">
+      Review campaign results, agent productivity, contact rates,
+      attendance, and recent operational changes.
+    </p>
+
+    <h3>2. Possible Contributing Factors</h3>
+    <p id="problemCauses">
+      Reduced contact rates, lower agent productivity, attendance
+      concerns, or changes affecting campaign execution.
+    </p>
+
+    <h3>3. Recommended Management Action</h3>
+    <p id="problemAction">
+      Validate the findings, discuss the issue with the responsible
+      Operations Manager, and agree on appropriate corrective actions.
+    </p>
+
+    <h3>4. Monitoring and Follow-up</h3>
+    <p id="problemMonitoring">
+      Monitor campaign results after implementation, evaluate whether
+      performance improves, and adjust the action plan when necessary.
+    </p>
+  </div>
+
+  <p class="note">
+    These are illustrative scenarios. Actual corrective actions
+    should be based on verified operational evidence.
+  </p>
+</div>
+
 
   <div class="card">
     <h3>Why Standardized Procedures Matter</h3>
@@ -838,6 +902,49 @@
   });
 </script>
 
+ 
+<script>
+  const problemCases = {
+    performance: {
+      title: "Campaign Performance Below Target",
+      description: "Campaign results have fallen below the required target. The reason for the decline has not yet been established.",
+      investigation: "Review campaign results, agent productivity, contact rates, attendance, appointment quality, and recent operational changes.",
+      causes: "Reduced contact rates, lower agent productivity, attendance concerns, or changes affecting campaign execution.",
+      action: "Validate the findings, discuss the issue with the responsible Operations Manager, and agree on corrective actions that address the verified problem.",
+      monitoring: "Monitor campaign results after implementation, evaluate whether performance improves, and adjust the action plan when necessary."
+    },
+    attendance: {
+      title: "Declining Workforce Attendance",
+      description: "Absenteeism and attendance issues are affecting available staffing and campaign coverage.",
+      investigation: "Review attendance records, identify recurring patterns, discuss concerns with Team Leaders and Operations Managers, and establish the reasons behind the absences.",
+      causes: "Recurring attendance issues, personal circumstances, transportation difficulties, scheduling concerns, or other factors that need verification.",
+      action: "Address individual cases appropriately, coordinate staffing adjustments, and establish clear expectations and follow-up responsibilities.",
+      monitoring: "Review attendance trends, check whether agreed actions are being followed, and assess whether staffing coverage has improved."
+    },
+    quality: {
+      title: "Declining Call Quality",
+      description: "Call evaluations indicate that appointment quality or compliance with qualification requirements is declining.",
+      investigation: "Review recorded calls, compare evaluation results, identify recurring agent errors, and discuss observations with the QA and Operations teams.",
+      causes: "Inconsistent application of qualification requirements, gaps in agent understanding, coaching needs, or inconsistent call evaluations.",
+      action: "Provide targeted coaching, clarify existing requirements, and conduct call calibration sessions where evaluation consistency needs improvement.",
+      monitoring: "Review subsequent call evaluations, check whether coaching has improved performance, and continue calibration when needed."
+    }
+  };
+
+  const problemSelector = document.getElementById("problemScenario");
+
+  problemSelector.addEventListener("change", function () {
+    const item = problemCases[this.value];
+
+    document.getElementById("problemTitle").textContent = item.title;
+    document.getElementById("problemDescription").textContent = item.description;
+    document.getElementById("problemInvestigation").textContent = item.investigation;
+    document.getElementById("problemCauses").textContent = item.causes;
+    document.getElementById("problemAction").textContent = item.action;
+    document.getElementById("problemMonitoring").textContent = item.monitoring;
+  });
+</script>
+ 
   
 </body>
 </html>
