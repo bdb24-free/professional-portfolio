@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional portfolio showcasing business operations, leadership, process improvement and performance analytics.">
+  <meta name="description" content="Independent business experience covering retail operations, procurement, vehicle trading, real estate coordination and business management.">
   <title>Independent Business Projects | Portfolio</title>
 
   <style>
@@ -104,7 +104,17 @@
     .btn.primary { background: var(--accent); color: #07151c; }
 
     section { padding: 65px 0; border-top: 1px solid var(--line); }
+section[id],
+.hero[id] {
+  scroll-margin-top: 100px;
+}
 
+@media (max-width: 650px) {
+  section[id],
+  .hero[id] {
+    scroll-margin-top: 130px;
+  }
+}
     .section-label {
       color: var(--accent);
       font-size: 12px;
@@ -131,6 +141,129 @@
     }
 
     .card h3 { margin-top: 0; color: var(--accent); }
+    
+.independent-intro {
+  padding: 30px;
+  margin-top: 25px;
+  background: linear-gradient(135deg, var(--panel), var(--panel2));
+}
+
+.intro-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.intro-heading h3 {
+  margin-bottom: 4px;
+}
+
+.intro-heading .date {
+  margin: 0;
+}
+
+.project-tag {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 6px 12px;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.independent-focus {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.independent-focus div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.independent-focus strong {
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.independent-focus span {
+  color: var(--text);
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .independent-focus {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.project-card {
+  margin-top: 25px;
+}
+
+.real-estate-card {
+  border-left: 3px solid var(--accent);
+}
+
+.promotion-card {
+  border-left: 3px solid #6689b8;
+  background: linear-gradient(135deg, var(--panel), #142238);
+}
+
+.project-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.project-heading h3 {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.project-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.project-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.project-details strong {
+  color: var(--accent);
+  font-size: 14px;
+}
+
+.project-details span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .project-details {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
     .card p, .card li { color: var(--muted); }
 
     .timeline {
@@ -219,136 +352,255 @@
     </div>
   </div>
 
-    <section>
-      <div class="container">
-        <div class="section-label">01 / Independent Work</div>
-        <h2>Independent Operations and Business Projects</h2>
-        <p class="intro">
-          <strong>Self-Employed | April 2020 – Present</strong><br><br>
-          My independent work has involved participating in and
-          coordinating different business activities. The scope of
-          each project has varied, requiring practical involvement
-          in purchasing, supplier discussions, transaction monitoring,
-          marketing support, documentation and coordination with
-          other people.
+
+<section>
+  <div class="container">
+    <div class="section-label">01 / Independent Work</div>
+    <h2>Independent Operations and Business Projects</h2>
+
+    <div class="card independent-intro">
+      <div class="intro-heading">
+        <div>
+          <h3>Self-Employed</h3>
+          <p class="date">April 2020 – Present</p>
+        </div>
+        <span class="project-tag">Independent Experience</span>
+      </div>
+
+      <p>
+        My independent work has involved participating in and
+        coordinating different business activities. The scope of
+        each project has varied, requiring practical involvement
+        in purchasing, supplier discussions, transaction monitoring,
+        marketing support, documentation and coordination with
+        other people.
+      </p>
+
+      <div class="independent-focus">
+        <div>
+          <strong>01</strong>
+          <span>Retail & Procurement</span>
+        </div>
+        <div>
+          <strong>02</strong>
+          <span>Vehicle Trading</span>
+        </div>
+        <div>
+          <strong>03</strong>
+          <span>Real Estate</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    
+<section id="retail">
+  <div class="container">
+    <div class="section-label">02 / Retail & Procurement</div>
+    <h2>Retail Operations and Supplier Coordination</h2>
+
+    <div class="card project-card">
+      <div class="project-heading">
+        <h3>Small Retail Business – Purchasing and Supplier Coordination</h3>
+        <span class="project-tag">Retail Operations</span>
+      </div>
+
+      <p>
+        Participated in the purchasing and supply requirements of
+        a small neighborhood retail business. Coordinated with
+        suppliers, compared available options and negotiated
+        quantities and pricing to support purchasing needs.
+      </p>
+
+      <p>
+        This involved making practical purchasing decisions,
+        considering product availability and managing supplies
+        according to the needs of the business.
+      </p>
+
+      <div class="project-details">
+        <div>
+          <strong>Purchasing</strong>
+          <span>Product selection and quantity requirements</span>
+        </div>
+        <div>
+          <strong>Supplier Coordination</strong>
+          <span>Discussions and purchasing negotiations</span>
+        </div>
+        <div>
+          <strong>Supply Management</strong>
+          <span>Availability and business requirements</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="vehicle">
+  <div class="container">
+    <div class="section-label">03 / Vehicle Trading</div>
+    <h2>Vehicle Trading and Transaction Management</h2>
+
+    <div class="card project-card">
+      <div class="project-heading">
+        <h3>Vehicle Buying, Selling and Financing Coordination</h3>
+        <span class="project-tag">Business Transactions</span>
+      </div>
+
+      <p>
+        Participated in vehicle trading activities involving
+        the purchase and resale of vehicles. Monitored financing
+        arrangements and tracked transaction-related responsibilities
+        throughout the process.
+      </p>
+
+      <p>
+        This required attention to transaction details, financial
+        commitments and coordination to help move each transaction
+        forward.
+      </p>
+
+      <div class="project-details">
+        <div>
+          <strong>Vehicle Transactions</strong>
+          <span>Buying and selling activities</span>
+        </div>
+        <div>
+          <strong>Financing Monitoring</strong>
+          <span>Tracking financing arrangements and commitments</span>
+        </div>
+        <div>
+          <strong>Transaction Coordination</strong>
+          <span>Monitoring requirements and follow-through</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="real-estate">
+  <div class="container">
+    <div class="section-label">04 / Real Estate</div>
+    <h2>Real Estate Project Coordination</h2>
+
+    <div class="card project-card real-estate-card">
+      <div class="project-heading">
+        <h3>Land Subdivision Project Coordination</h3>
+        <span class="project-tag">Project Coordination</span>
+      </div>
+
+      <p>
+        Participated in a land subdivision project, including
+        recruiting agents and organizing communication through
+        a dedicated group to coordinate project-related activities.
+      </p>
+
+      <p>
+        Also assisted with client-related documentation and
+        follow-up, helping maintain communication and track
+        outstanding requirements as the project progressed.
+      </p>
+
+      <div class="project-details">
+        <div>
+          <strong>Agent Coordination</strong>
+          <span>Recruitment and communication</span>
+        </div>
+        <div>
+          <strong>Client Documentation</strong>
+          <span>Assisting with document requirements</span>
+        </div>
+        <div>
+          <strong>Project Follow-Up</strong>
+          <span>Tracking outstanding matters</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card project-card promotion-card">
+      <div class="project-heading">
+        <h3>Property Promotion and Marketing Support</h3>
+        <span class="project-tag">Sales Support</span>
+      </div>
+
+      <p>
+        Supported property promotion through practical marketing
+        materials and local advertising activities, including
+        tarpaulins, flyers and Facebook advertisements.
+      </p>
+
+      <p>
+        These activities focused on promoting available properties
+        and supporting inquiries from potential buyers.
+      </p>
+
+      <div class="project-details">
+        <div>
+          <strong>Promotional Materials</strong>
+          <span>Tarpaulins and flyers</span>
+        </div>
+        <div>
+          <strong>Local Advertising</strong>
+          <span>Facebook advertisements</span>
+        </div>
+        <div>
+          <strong>Property Promotion</strong>
+          <span>Supporting buyer inquiries</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section>
+  <div class="container">
+    <div class="section-label">05 / Practical Experience</div>
+    <h2>Business and Operational Capabilities</h2>
+    <p class="intro">
+      Across these independent projects, I have applied practical
+      business and operational skills involving coordination,
+      decision-making, negotiation and follow-through.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Planning and Coordination</h3>
+        <p>
+          Organizing activities, coordinating with suppliers
+          and agents, and following up on business requirements
+          to keep activities moving forward.
         </p>
       </div>
-    </section>
 
-    <section id="retail">
-      <div class="container">
-        <div class="section-label">02 / Retail & Procurement</div>
-        <h2>Retail Operations and Supplier Coordination</h2>
-
-        <div class="card">
-          <h3>Retail Purchasing and Inventory Support</h3>
-          <p>
-            Participated in the day-to-day business requirements of
-            a sari-sari store, including purchasing supplies and
-            coordinating with suppliers. Compared available options
-            and negotiated quantities and pricing to support
-            purchasing needs.
-          </p>
-          <p>
-            This involved practical decisions around purchasing,
-            product availability and managing supplies based on
-            the needs of the business.
-          </p>
-        </div>
+      <div class="card">
+        <h3>Negotiation and Decision-Making</h3>
+        <p>
+          Discussing purchasing terms, comparing available
+          options and making practical decisions based on
+          business needs and transaction requirements.
+        </p>
       </div>
-    </section>
 
-    <section id="vehicle">
-      <div class="container">
-        <div class="section-label">03 / Vehicle Trading</div>
-        <h2>Vehicle Trading and Transaction Monitoring</h2>
-
-        <div class="card">
-          <h3>Buying, Selling and Financing Coordination</h3>
-          <p>
-            Participated in vehicle trading activities involving
-            the buying and selling of vehicles. Monitored financing
-            arrangements and tracked transaction-related
-            responsibilities throughout the process.
-          </p>
-          <p>
-            The work required attention to transaction details,
-            financial commitments and the coordination needed
-            to move each deal forward.
-          </p>
-        </div>
+      <div class="card">
+        <h3>Documentation and Follow-Through</h3>
+        <p>
+          Tracking transaction requirements, assisting with
+          documentation and following up on outstanding
+          matters to support continuity.
+        </p>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section id="real-estate">
-      <div class="container">
-        <div class="section-label">04 / Real Estate</div>
-        <h2>Real Estate Project Coordination</h2>
-
-        <div class="card">
-          <h3>Land Subdivision Project</h3>
-          <p>
-            Participated in a land subdivision project, including
-            recruiting agents and organizing communication through
-            a dedicated group to coordinate project-related
-            activities.
-          </p>
-          <p>
-            Also assisted with client-related documentation and
-            follow-up, helping maintain communication and track
-            requirements as the project progressed.
-          </p>
-        </div>
-
-        <div class="card" style="margin-top:18px">
-          <h3>Property Promotion and Marketing Support</h3>
-          <p>
-            Supported property promotion through practical
-            marketing materials and local advertising activities,
-            including tarpaulins, flyers and Facebook advertisements.
-          </p>
-          <p>
-            These activities focused on helping promote available
-            properties and support inquiries from potential buyers.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-label">05 / Practical Experience</div>
-        <h2>Business and Operational Approach</h2>
-
-        <div class="grid">
-          <div class="card">
-            <h3>Planning and Coordination</h3>
-            <p>
-              Organizing activities, coordinating with suppliers
-              and agents, and following up on business requirements.
-            </p>
-          </div>
-
-          <div class="card">
-            <h3>Negotiation and Decision-Making</h3>
-            <p>
-              Discussing purchasing terms, comparing available
-              options and making practical decisions based on
-              business requirements.
-            </p>
-          </div>
-
-          <div class="card">
-            <h3>Documentation and Follow-Through</h3>
-            <p>
-              Keeping track of transaction requirements,
-              coordinating documents and following up on
-              outstanding matters.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <section id="contact">
       <div class="container">
