@@ -495,7 +495,56 @@
   </div>
 </div>
 
+      
+<div class="demo" id="operations-dashboard">
+  <h3>Operations Performance Dashboard</h3>
+  <p class="note">
+    Interactive portfolio demonstration using fictional campaign data.
+  </p>
 
+  <label for="dashboardCampaign">Select Campaign</label>
+  <select id="dashboardCampaign">
+    <option value="campaignA">Campaign A</option>
+    <option value="campaignB">Campaign B</option>
+    <option value="campaignC">Campaign C</option>
+  </select>
+
+  <div class="grid">
+    <div class="card">
+      <p class="note">Target Achievement</p>
+      <h3 id="dashAchievement">92%</h3>
+      <p class="note">Campaign performance</p>
+    </div>
+
+    <div class="card">
+      <p class="note">Appointments Set</p>
+      <h3 id="dashAppointments">460</h3>
+      <p class="note">Total appointments</p>
+    </div>
+
+    <div class="card">
+      <p class="note">Quality Score</p>
+      <h3 id="dashQuality">94%</h3>
+      <p class="note">Call quality results</p>
+    </div>
+
+    <div class="card">
+      <p class="note">Attendance</p>
+      <h3 id="dashAttendance">96%</h3>
+      <p class="note">Workforce attendance</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Campaign Performance Summary</h3>
+    <p id="dashSummary">
+      Campaign A is performing above its target, with strong
+      appointment quality and workforce attendance.
+    </p>
+  </div>
+</div>
+
+      
       <div class="demo">
         <h3>Interactive KPI Demonstration</h3>
         <p class="note">Illustrative calculator — not actual company performance data.</p>
@@ -565,6 +614,48 @@
   actual.addEventListener("input", updateKPI);
   updateKPI();
 </script>
+  
+<script>
+  const campaignData = {
+    campaignA: {
+      achievement: "92%",
+      appointments: "460",
+      quality: "94%",
+      attendance: "96%",
+      summary: "Campaign A is performing above its target, with strong appointment quality and workforce attendance."
+    },
+    campaignB: {
+      achievement: "84%",
+      appointments: "420",
+      quality: "89%",
+      attendance: "91%",
+      summary: "Campaign B is below its performance target. Appointment quality and attendance should be reviewed to identify improvement opportunities."
+    },
+    campaignC: {
+      achievement: "105%",
+      appointments: "525",
+      quality: "97%",
+      attendance: "98%",
+      summary: "Campaign C is exceeding its target, with strong call quality and workforce attendance. Current practices should be maintained."
+    }
+  };
 
+  const campaignSelector = document.getElementById("dashboardCampaign");
+
+  function updateDashboard() {
+    const data = campaignData[campaignSelector.value];
+
+    document.getElementById("dashAchievement").textContent = data.achievement;
+    document.getElementById("dashAppointments").textContent = data.appointments;
+    document.getElementById("dashQuality").textContent = data.quality;
+    document.getElementById("dashAttendance").textContent = data.attendance;
+    document.getElementById("dashSummary").textContent = data.summary;
+  }
+
+  campaignSelector.addEventListener("change", updateDashboard);
+  updateDashboard();
+</script>
+
+  
 </body>
 </html>
